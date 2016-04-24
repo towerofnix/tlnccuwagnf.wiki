@@ -1,0 +1,81 @@
+## `if(expression, true-callback[, false-callback])`
+Evaluate `expression`, and call `true-callback` if it returns `true` and `false-callback` if it returns `false`.
+```python
+foo => true;
+
+if(foo, fn() {
+  print('foo is true!');
+}, fn() {
+  print('foo is false!');
+});
+```
+
+## `print(...arguments)`
+Print all the `arguments` to the console.
+```python
+print('Meow', "I'm a cat!");
+```
+
+## `concat(...strings)`
+Join all the `strings` together.
+```python
+concat('foo', 'bar', 'baz'); # 'foobarbaz'
+```
+
+## `obj()`
+Create an empty object.
+```python
+foo => obj();
+foo.bar -> 'baz';
+```
+
+## `+(x, y); -(x, y); /(x, y); *(x, y)`
+Math.
+```python
++(5, 6); # 11
+-(11, 1); # 10
+/(15, 3); # 5
+*(2, 3); # 6
+```
+
+## `and(x, y); not(x); or(expression)`
+Logic.
+```python
+and(true, true); # true
+not(true); # false
+or(true, false); # true
+```
+
+## `eq(x, y); lt(x, y); gt(x, y)`
+Are `x` `y` equal, is `x` less than `y`, is `x` greater than `y`, respectively.
+```python
+eq('hello', 'world'); # false
+lt(1, 2); # true
+gt(1, 2); # false
+```
+
+## `is(x, y)`
+Is `x` the same as `y`.
+```python
+is(foo, bar); # false
+is(baz, baz); # true
+```
+
+## `loop(fn)`
+Call `fn` until it `return()`s true.
+
+
+## `use(filename)`
+Load the `filename` module.
+
+## `exists(var)`
+Is `var` defined.
+
+## `return(something)`
+Return `something` to the caller. **Can only be used within a function.**
+```python
+foo => fn() {
+  return('Hello!')
+};
+foo(); # 'Hello!'
+```
