@@ -1,4 +1,4 @@
-## `if(expression, true-callback[, false-callback])`
+**if**(expression, true-callback, *false-callback*)
 Evaluate `expression`, and call `true-callback` if it returns `true` and `false-callback` if it returns `false`.
 ```python
 foo => true;
@@ -8,28 +8,41 @@ if(foo, fn() {
 }, fn() {
   print('foo is false!');
 });
+
+# false-callback is optional #
+if(foo, fn() {
+  print('foo is true!');
+});
 ```
 
-## `print(...arguments)`
+---
+
+**print**(...arguments)
 Print all the `arguments` to the console.
 ```python
 print('Meow', "I'm a cat!");
 ```
 
-## `concat(...strings)`
+---
+
+**concat**(...strings)`
 Join all the `strings` together.
 ```python
 concat('foo', 'bar', 'baz'); # 'foobarbaz'
 ```
 
-## `obj()`
+---
+
+**obj**()`
 Create an empty object.
 ```python
 foo => obj();
 foo.bar -> 'baz';
 ```
 
-## `+(x, y); -(x, y); /(x, y); *(x, y)`
+---
+
+**+**(x, y); **-**(x, y); **/**(x, y); __*__(x, y)
 Math.
 ```python
 +(5, 6); # 11
@@ -38,7 +51,9 @@ Math.
 *(2, 3); # 6
 ```
 
-## `and(x, y); not(x); or(expression)`
+---
+
+**and**(foo, bar); **not**(baz); **or**(blap)`
 Logic.
 ```python
 and(true, true); # true
@@ -46,33 +61,44 @@ not(true); # false
 or(true, false); # true
 ```
 
-## `eq(x, y); lt(x, y); gt(x, y)`
-Are `x` `y` equal, is `x` less than `y`, is `x` greater than `y`, respectively.
+---
+
+**eq**(x, y); **lt**(x, y); **gt**(x, y)
+Are `x` `y` equal, is `x` less than `y`, is `x` greater than `y`, respectively. _Returns a boolean_.
 ```python
 eq('hello', 'world'); # false
 lt(1, 2); # true
 gt(1, 2); # false
 ```
 
-## `is(x, y)`
-Is `x` the same as `y`.
+---
+
+**is**(a, b)
+Is `a` the same as `b`. _Returns a boolean_.
 ```python
 is(foo, bar); # false
 is(baz, baz); # true
 ```
 
-## `loop(fn)`
+---
+
+**loop**(fn)
 Call `fn` until it `return()`s true.
 
+---
 
-## `use(filename)`
-Load the `filename` module.
+**use**(filename)
+Load the `filename` module. _Returns module_.
 
-## `exists(var)`
-Is `var` defined.
+---
 
-## `return(something)`
-Return `something` to the caller. **Can only be used within a function.**
+**exists**(var)
+Is `var` defined. _Returns a boolean_.
+
+---
+
+**return**(something)
+Returns `something` to the function caller. **May only be used within a function.**
 ```python
 foo => fn() {
   return('Hello!')
