@@ -1,4 +1,4 @@
 #### Syntax
-[Comments](#comments) 
-[Variables](#variables) 
-[Functions](#functions) 
+[Comments](#comments)  
+[Variables](#variables)  
+[Functions](#functions)  
