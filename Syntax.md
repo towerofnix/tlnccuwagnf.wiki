@@ -16,8 +16,8 @@ Tulun comments are *pythonic*, in that the **#** (hashtag) character denotes the
 *Note: it is not recommended to not 'close' your inline comments as it can break some syntax highlighters. Although, it will not be misinterpreted by Tulun itself.*
 ```
 # this
-wont
-work #
+will
+break #
 ```
 *Note: multiline comments that sit on one line only act in exactly the same way as inline comments.*
 ```
