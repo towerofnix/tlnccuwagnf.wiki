@@ -37,7 +37,7 @@ concat('foo', 'bar', 'baz'); # 'foobarbaz'
 Create an empty object.
 ```python
 foo => obj();
-foo.bar -> 'baz';
+foo.bar > 'baz';
 ```
 
 ---
