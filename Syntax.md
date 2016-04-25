@@ -13,6 +13,17 @@ Tulun comments are *pythonic*, in that the **#** (hashtag) character denotes the
  I'm a multiline comment!
 :#
 ```
+*Note: it is not recommended to not 'close' your inline comments as it can break some syntax highlighters. Although, it will not be misinterpreted by Tulun itself.*
+```
+# this
+wont
+work #
+```
+*Note: multiline comments that sit on one line only act in exactly the same way as inline comments.*
+```
+# this #
+#: is the same as this :#
+```
 
 ## Variables
 In Tulun, there are *three* ways of using variables:
