@@ -20,7 +20,7 @@ if(foo, fn() {
 ####**print**(...arguments)
 Print all the `arguments` to the console.
 ```python
-print('Meow', "I'm a cat!");
+print('Meow', "I'm a cat!"); # Meow I'm a cat!
 ```
 
 ---
@@ -43,6 +43,7 @@ foo.bar > 'baz';
 ---
 
 ####**+**(x, y); **-**(x, y); **/**(x, y); __*__(x, y)
+####add(x, y); minus(x, y); divide(x, y); multiply(x, y)
 Math.
 ```python
 +(5, 6); # 11
@@ -53,6 +54,7 @@ Math.
 
 ---
 
+####&(foo, bar); !(baz); |(blap)
 ####**and**(foo, bar); **not**(baz); **or**(blap)`
 Logic.
 ```python
@@ -63,6 +65,7 @@ or(true, false); # true
 
 ---
 
+#### =(x, y); <(x, y); >(x, y)
 ####**eq**(x, y); **lt**(x, y); **gt**(x, y)
 Are `x` `y` equal, is `x` less than `y`, is `x` greater than `y`, respectively. _Returns a boolean_.
 ```python
@@ -74,7 +77,7 @@ gt(1, 2); # false
 ---
 
 ####**is**(a, b)
-Is `a` the same as `b`. _Returns a boolean_.
+Is `a` the same variable as `b`. _Returns a boolean_.
 ```python
 is(foo, bar); # false
 is(baz, baz); # true
@@ -83,7 +86,25 @@ is(baz, baz); # true
 ---
 
 ####**loop**(fn)
-Call `fn` until it `return()`s true.
+Repeat until the given `fn` returns something other than `true`. You can create some pretty fancy stuff with this:
+```python
+# while loop #
+while => fn(test, f) {
+  if(test(), fn() {
+    loop(fn() {
+      f();
+      return(test());
+    });
+  });
+};
+
+# reverse while loop #
+until => fn(test, f) {
+  while(fn() {
+    return(not(test()));
+  }, f);
+};
+```
 
 ---
 
