@@ -3,14 +3,14 @@ Evaluate `expression`, and call `true-callback` if it returns `true` and `false-
 ```python
 foo => true;
 
-if(foo, fn() {
+if(foo, {
   print('foo is true!');
-}, fn() {
+}, {
   print('foo is false!');
 });
 
 # false-callback is optional #
-if(foo, fn() {
+if(foo, {
   print('foo is true!');
 });
 ```
@@ -89,9 +89,9 @@ is(baz, baz); # true
 Repeat until the given `fn` returns something other than `true`. You can create some pretty fancy stuff with this:
 ```python
 # while loop #
-while => fn(test, f) {
-  if(test(), fn() {
-    loop(fn() {
+while => (test, f) {
+  if(test(), {
+    loop({
       f();
       return(test());
     });
@@ -99,8 +99,8 @@ while => fn(test, f) {
 };
 
 # reverse while loop #
-until => fn(test, f) {
-  while(fn() {
+until => (test, f) {
+  while({
     return(not(test()));
   }, f);
 };
@@ -121,7 +121,7 @@ Is `var` defined. _Returns a boolean_.
 ####**return**(something)
 Returns `something` to the function caller. **May only be used within a function.**
 ```python
-foo => fn() {
+foo => {
   return('Hello!')
 };
 foo(); # 'Hello!'
