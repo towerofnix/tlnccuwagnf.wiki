@@ -100,7 +100,7 @@ print(some-variable) # new value #
 As you can tell it did as would be expected. Assigning creates a new variable from a scope, while changing changes the value of a variable in any scope it has access to.
 
 ## Functions
-In Tulun, **functions are king**. Pretty much everything (including [things like if](Builtins#ifexpression-true-callback-false-callback!)) are functions. Because of this, you have *many* options when defining them.
+In Tulun, **functions are king**. Pretty much everything (including [things like if!](Builtins#ifexpression-true-callback-false-callback)) are functions. Because of this, you have *many* options when defining them.
 ```python
 x => {
   # this is the function 'body' #
