@@ -32,17 +32,17 @@ In Tulun, there are *three* ways of using variables:
 Assigning a variable and then accessing it:
 ```js
 x => 5;
-print(x); # 5
+print(x); # 5 #
 ```
 Assigning a variable inside a scope, then attempting to access it:
 ```js
 foo => {
   x => 3;
-  print(x); # 3
+  print(x); # 3 #
 };
 
 foo();
-print(x); # Variable not defined, so error
+print(x); # Variable not defined, so error #
 ```
 
 **Changing** is different in that it modifies the value of an already created variable. This makes it so that when you access the variable later, it takes the value assigned by the change.
@@ -57,7 +57,7 @@ foo => {
 
 foo();
 
-print(x); # 15
+print(x); # 15 #
 ```
 Now, the question is, how is this useful? You don't want a function changing some variable it shouldn't have access to!
 
@@ -99,7 +99,7 @@ x => {
 };
 
 # functions are called with parentheses/brackets #
-x(); # prints "function x() was called"
+x(); # prints "function x() was called" #
 ```
 The above example showcases a **non-argumented function**, where the function simply executes it's body and then continues on. However, if, for example, you wanted to make your own function that **takes arguments**, then you have to use parentheses/brackets when defining:
 ```python
@@ -110,7 +110,7 @@ x => (y, z) {
 };
 
 # arguments are separated by commas #
-x('hello', 'world'); # prints "y is: hello" and "z is: world"
+x('hello', 'world'); # prints "y is: hello" and "z is: world" #
 ```
 
 *Note: shorthand functions are being implemented.*
