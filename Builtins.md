@@ -109,6 +109,17 @@ until => (test, f) {
 
 ---
 
+#### sleep(seconds)
+Pause the entire interpreter for `seconds` seconds.
+
+```python
+print('Sleeping for five seconds...');
+sleep(5);
+print('Finished!');
+```
+
+---
+
 ####**use**(filename)
 Load the `filename` module. _Returns module_.
 
