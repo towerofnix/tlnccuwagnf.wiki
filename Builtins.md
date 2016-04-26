@@ -20,7 +20,7 @@ if(foo, {
 ####**print**(...arguments)
 Print all the `arguments` to the console.
 ```python
-print('Meow', "I'm a cat!"); # Meow I'm a cat!
+print('Meow', "I'm a cat!"); # Meow I'm a cat! #
 ```
 
 ---
@@ -28,7 +28,7 @@ print('Meow', "I'm a cat!"); # Meow I'm a cat!
 ####**concat**(...strings)
 Join all the `strings` together.
 ```python
-concat('foo', 'bar', 'baz'); # 'foobarbaz'
+concat('foo', 'bar', 'baz'); # 'foobarbaz' #
 ```
 
 ---
@@ -46,10 +46,10 @@ foo.bar > 'baz';
 ####add(x, y); minus(x, y); divide(x, y); multiply(x, y)
 Math.
 ```python
-+(5, 6); # 11
--(11, 1); # 10
-/(15, 3); # 5
-*(2, 3); # 6
++(5, 6);  # 11 #
+-(11, 1); # 10 #
+/(15, 3); #  5 #
+*(2, 3);  #  6 #
 ```
 
 ---
@@ -58,29 +58,30 @@ Math.
 ####**and**(foo, bar); **not**(baz); **or**(blap)`
 Logic.
 ```python
-and(true, true); # true
-not(true); # false
-or(true, false); # true
+and(true, true); # true  #
+not(true);       # false #
+or(true, false); # true  #
 ```
 
 ---
 
 #### =(x, y); <(x, y); >(x, y)
 ####**eq**(x, y); **lt**(x, y); **gt**(x, y)
-Are `x` `y` equal, is `x` less than `y`, is `x` greater than `y`, respectively. _Returns a boolean_.
+Are `x` `y` equal (numbers only!), is `x` less than `y`, is `x` greater than `y`, respectively. _Returns a boolean_.
 ```python
-eq('hello', 'world'); # false
-lt(1, 2); # true
-gt(1, 2); # false
+eq(3, 3); # true  #
+lt(1, 2); # true  #
+gt(1, 2); # false #
 ```
 
 ---
 
 ####**is**(a, b)
-Is `a` the same variable as `b`. _Returns a boolean_.
+Is `a` the same as `b`. _Returns a boolean_.
 ```python
-is(foo, bar); # false
-is(baz, baz); # true
+is(foo, bar);     # false #
+is(baz, baz);     # true  #
+is('Foo', 'Foo'); # true  #
 ```
 
 ---
@@ -124,5 +125,5 @@ Returns `something` to the function caller. **May only be used within a function
 foo => {
   return('Hello!')
 };
-foo(); # 'Hello!'
+foo(); # Hello! #
 ```
