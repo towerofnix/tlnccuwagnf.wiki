@@ -4,25 +4,16 @@
 - [Functions](#functions)
 
 ## Comments
-Tulun comments are *pythonic*, in that the **#** (hashtag) character denotes the start of a comment. Unlike Python, however, Tulun allows for **multiline** comments.
+Tulun comments are *pythonic*, in that the **#** (hashtag) character denotes the **start (and end!)** of a comment. Unlike Python, however, Tulun's comments are **multiline**. For example:
 ```
-# Hi there! I'm an inline comment! #
+# Hello #
+# print() will not run #
 
-#:
- Hello!
- I'm a multiline comment!
-:#
-```
-*Note: it is not recommended to not 'close' your inline comments as it can break some syntax highlighters. Although, it will not be misinterpreted by Tulun itself.*
-```
-# this
-will
-break #
-```
-*Note: multiline comments that sit on one line only act in exactly the same way as inline comments.*
-```
-# this #
-#: is the same as this :#
+#
+look ma!
+multiline comments!
+#
+
 ```
 
 ## Variables
