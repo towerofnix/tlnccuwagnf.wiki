@@ -13,6 +13,7 @@
 [= < > eq lt gt](Builtins#x-y-x-y-x-y)  
 [is](Builtins#isa-b)  
 [loop](Builtins#loopfn)  
+[sleep](Builtins#sleepseconds)  
 [use](Builtins#usefilename)  
 [exists](Builtins#existsvar)  
 [return](Builtins#returnsomething)  
