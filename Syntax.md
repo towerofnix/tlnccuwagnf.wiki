@@ -113,4 +113,33 @@ x => (y, z) {
 x('hello', 'world'); # prints "y is: hello" and "z is: world" #
 ```
 
-*Note: shorthand functions are being implemented.*
+## Surround Functions
+**Note: surround functions are currently under the _beta_ tag.**
+Surround functions are really cool- they allow you to do things like this:
+```js
+x => (1 + 2);
+print(x); # 3 #
+```
+All functions in Tulun can _also_ be invoked as surround functions using this syntax:
+```js
+# surround function #
+(arg1 fn arg2)
+
+# normal function #
+fn(arg1, arg2)
+```
+Note the parenthesis/brackets; surround function calls must *always* be wrapped in parenthesis/brackets. That means you HAVE to do this:
+```js
+((3 * 2) - (4 / 2))
+```
+rather than this:
+```js
+(3 * 2 - 4 / 2)
+```
+...but hey, it makes the order you're doing things in clearer anyway.
+
+If your function takes more than two arguments, then you simply add more after `arg2`:
+```js
+(arg1 fn arg2 arg3 arg4)
+fn(arg1, arg2, arg3, arg4)
+```
