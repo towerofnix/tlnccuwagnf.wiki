@@ -123,7 +123,7 @@ All functions in Tulun can _also_ be invoked as surround functions using this sy
 # normal function #
 fn(arg1, arg2)
 ```
-Note the parenthesis/brackets; surround function calls must *always* be wrapped in parenthesis/brackets. That means you HAVE to do this:
+Note the parenthesis/brackets; **surround function calls must *always* be wrapped in parenthesis/brackets**. That means you HAVE to do this:
 ```python
 ((3 * 2) - (4 / 2))
 ```
