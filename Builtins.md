@@ -30,6 +30,7 @@ Join all the `strings` together.
 ```python
 concat('foo', 'bar', 'baz'); # 'foobarbaz' #
 ```
+**Note: the recommended way to call this operator is by using [surround functions](Syntax#surround-functions).**
 
 ---
 
@@ -51,6 +52,7 @@ Math.
 /(15, 3); #  5 #
 *(2, 3);  #  6 #
 ```
+**Note: the recommended way to call these operators is by using [surround functions](Syntax#surround-functions).**
 
 ---
 
@@ -62,7 +64,7 @@ and(true, true); # true  #
 not(true);       # false #
 or(true, false); # true  #
 ```
-
+**Note: the recommended way to call these operators is by using [surround functions](Syntax#surround-functions).**
 ---
 
 #### =(x, y); <(x, y); >(x, y)
@@ -73,6 +75,7 @@ eq(3, 3); # true  #
 lt(1, 2); # true  #
 gt(1, 2); # false #
 ```
+**Note: the recommended way to call these operators is by using [surround functions](Syntax#surround-functions).**
 
 ---
 
@@ -83,6 +86,7 @@ is(foo, bar);     # false #
 is(baz, baz);     # true  #
 is('Foo', 'Foo'); # true  #
 ```
+**Note: the recommended way to call this operator is by using [surround functions](Syntax#surround-functions).**
 
 ---
 
@@ -138,3 +142,4 @@ foo => {
 };
 foo(); # Hello! #
 ```
+**Note: return() will not behave like other languages when used within an if() - return() will return to the if(), not the (likely desired) top-level function caller.**
