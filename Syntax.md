@@ -2,6 +2,7 @@
 - [Comments](#comments)
 - [Variables](#variables)
 - [Functions](#functions)
+- [Surround Functions](#surround-functions)
 
 ## Comments
 Tulun comments are *pythonic*, in that the **# (hashtag) character denotes the start (and end!)** of a comment. Unlike Python, however, Tulun's comments are **multiline**. For example:
@@ -116,7 +117,7 @@ x('hello', 'world'); # prints "y is: hello" and "z is: world" #
 ## Surround Functions
 **Note: surround functions are currently under the _beta_ tag.**
 Surround functions are really cool- they allow you to do things like this:
-```js
+```python
 x => (1 + 2);
 print(x); # 3 #
 ```
@@ -129,11 +130,11 @@ All functions in Tulun can _also_ be invoked as surround functions using this sy
 fn(arg1, arg2)
 ```
 Note the parenthesis/brackets; surround function calls must *always* be wrapped in parenthesis/brackets. That means you HAVE to do this:
-```js
+```python
 ((3 * 2) - (4 / 2))
 ```
 rather than this:
-```js
+```python
 (3 * 2 - 4 / 2)
 ```
 ...but hey, it makes the order you're doing things in clearer anyway.
