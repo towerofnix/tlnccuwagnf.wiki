@@ -1,9 +1,3 @@
-## Contents
-- [Comments](#comments)
-- [Variables](#variables)
-- [Functions](#functions)
-- [Surround Functions](#surround-functions)
-
 ## Comments
 Tulun comments are *pythonic*, in that the **# (hashtag) character denotes the start (and end!)** of a comment. Unlike Python, however, Tulun's comments are **multiline**. For example:
 ```
