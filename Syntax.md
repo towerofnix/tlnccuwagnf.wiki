@@ -122,7 +122,7 @@ x => (1 + 2);
 print(x); # 3 #
 ```
 All functions in Tulun can _also_ be invoked as surround functions using this syntax:
-```js
+```python
 # surround function #
 (arg1 fn arg2)
 
