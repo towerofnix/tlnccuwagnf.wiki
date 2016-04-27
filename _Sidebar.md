@@ -1,9 +1,10 @@
-#### Syntax
-[Comments](#comments)  
-[Variables](#variables)  
-[Functions](#functions)  
+#### [Syntax](Syntax)
+[Comments](Syntax#comments)  
+[Variables](Syntax#variables)  
+[Functions](Syntax#functions)  
+[Surround Functions](Syntax#surround-functions)  
 
-#### Builtins
+#### [Builtins](Builtins)
 [if](Builtins#ifexpression-true-callback-false-callback)  
 [print](Builtins#printarguments)  
 [concat](Builtins#concatstrings)  
