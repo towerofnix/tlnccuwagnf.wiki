@@ -109,7 +109,6 @@ x('hello', 'world'); # prints "y is: hello" and "z is: world" #
 ```
 
 ## Surround Functions
-**Note: surround functions are currently under the _beta_ tag.**
 Surround functions are really cool- they allow you to do things like this:
 ```python
 x => (1 + 2);
@@ -138,3 +137,17 @@ If your function takes more than two arguments, then you simply add more after `
 (arg1 fn arg2 arg3 arg4)
 fn(arg1, arg2, arg3, arg4)
 ```
+
+## Objects
+Tulun objects are very similar to JavaScript objects. Take a look:
+```js
+// JavaScript
+var foo = new Object();
+foo.bar = 'baz';
+console.log(foo.bar); // baz
+```
+```python
+# Tulun equivalent #
+foo => obj();
+foo.bar -> 'baz';
+print(foo.bar); # baz #
