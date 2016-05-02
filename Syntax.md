@@ -20,7 +20,7 @@ In Tulun, there are *three* ways of using variables:
 
 **Accessing** works the same way as it does in any other programming language - it gets the value of a variable. If you assigned `x` to `42`, accessing `x` gets you `42`.
 
-**Assigning** also works the same as most other programming languages. It's JavaScript's equivalent of `let`; a variable created via assignment is local to the scope it was created in. You should always create a variable with assignment.
+**Assigning** also works the same as most other programming languages. In JavaScript, this would be `let`; a variable created via assignment is local to the scope it was created in. You should always create a variable with assignment.
 
 (By the way, the typical format for variable names in Tulun is *dash-case*, which is not supported by most other languages; so keep that in mind!)
 
